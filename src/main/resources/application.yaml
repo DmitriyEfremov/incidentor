@@ -1,3 +1,9 @@
 spring:
   application:
     name: incidentor
+  datasource:
+    url: jdbc:postgresql://localhost:8032/incidentorDB
+    username: inc1dentAdm
+    password: inc?nkn0wn3#4
+
+
